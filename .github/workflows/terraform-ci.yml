@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   azure-login:
-    runs-on: [self-hosted, Windows, X64, coop_angent]
+    runs-on: [self-hosted, Windows, X64]
 
     steps:
       - name: Azure Login using OIDC
