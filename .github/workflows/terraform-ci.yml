@@ -23,5 +23,5 @@ jobs:
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
       - name: Verify Azure Authentication
-        shell: pwsh
+        shell: powershell
         run: az account show
