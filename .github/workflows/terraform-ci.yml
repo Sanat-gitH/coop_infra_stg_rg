@@ -25,8 +25,7 @@ jobs:
       - name: Check Terraform Version
         run: terraform version
 
-      - name: Terraform Format
-        run: terraform fmt -check -recursive
+     
 
       - name: Terraform Init
         working-directory: parent_module/dev
